@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h>Heading</h>
+    <p id="p1">paragraph</p>
+
+    <!-- we can also apply inline js on this button:-->
+     <button onclick= "
+     console.log('button has been clicked!');
+     this.style.color= 'red';
+     this.innerText= 'new text';
+     document.getElementById('p1').innerHTML = 'new paragraph';
+     ">BUTTON</button>
+
+     <!-- Let's create another button and apply inline js but calling a function when clicked on it. -->
+      <button onclick="displayMsg()" id="id1">button1</button>
+      <!--the displayMsg function is defined in event.js file -->
+
+
+
+
+     <!-- We can also apply js on a button from other file. Let's do it on this button below: -->
+      <button id="id2">Button2</button>
+
+
+
+      <!-- now, making another button so i can apply event listener on it for click -->
+      <button id="id3">Button3</button>
+
+
+
+
+    <script src="event.js">komii</script>
+</body>
+</html>
